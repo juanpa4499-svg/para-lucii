@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8dce8">
+
+    <title>Para vos ❤️</title>
+
+    <link rel="stylesheet" href="amor.css">
+</head>
+
+<body>
+
+    <!-- PORTADA -->
+    <header id="inicio">
+        <h1> MI PRINCESA:</h1>
+        <h1>  LUCIA CASTILLO </h1>
+        <p> Este es un pequeño detallito para tratar de compensar todo lo que haces por mi.
+            sos la chica mas linda del mundo </p>
+
+        <a href="#historia" class="boton">
+            Como nos conocimos?
+        </a>
+    </header>
+
+
+    <!-- NUESTRA HISTORIA -->
+    <section id="historia">
+        <h2> NUESTRA HISTORIA </h2>
+
+        <p> La verdad, fue algo muy inesperado, quizá una obra del destino, que te hizo decidirte
+            en pedir ese ejercicio que justo yo estaba haciendo en mi casa. Si algo minimo cambiaba,
+            probablemente hoy no sabriamos de nuestra existencia.
+        </p>
+        <p> Y si no bastaba con eso, tuvo que ser ese día en donde decidí ir a visitarte
+            a tu departamento para ayudarte con Analisis I, probablemente la mejor decisión 
+            de mi vida. Donde luego de eso, terminaría de conocerte y de enamorarme completa y perdidamente
+            de vos.
+        </p>
+        <p> Hoy, luego de practicamente 6 meses juntos, puedo decirte que no podría estar
+            mas feliz de tenerte a mi lado, a pesar de las discusiones y diferencias, el amor
+            que siento por vos pesa muchisimo más.
+        </p>
+    </section>
+
+
+    <!-- GALERÍA DE FOTOS -->
+    <section id="fotos">
+        <h2> GALERÍA DE FOTOS NUESTRAS c:</h2>
+
+        <div class="galeria">
+            <img src="fotos/956f4e02-1eb3-4fb1-8f94-e86f04d63ae4.jpg" alt="Recuerdo 1">
+            <img src="fotos/IMG-20260913-WA0081.jpg" alt="Recuerdo 2">
+            <img src="fotos/Screenshot_20261221-222256.jpg" alt="Recuerdo 3">
+        </div>
+    </section>
+
+
+    <!-- CARTA -->
+    <section id="carta">
+        <h2> PARA VOS</h2>
+
+        <div class="carta-contenido">
+            <p> Bueno, la verdad que no se por donde empezar, tengo tanto para decirte mi princesa linda... 
+                Sos la luz que ilumina mis días. Si son oscuros, me permitis ver. Si son claros, me los aclaras aún mas.
+                Ya te lo dije muchas veces, pero sos la chica con la que siempre soñe estar y con la que me voy
+                a casar. No me imagino un futuro sin vos...
+            </p>
+            <p>
+                Espero que lo nuestro duré para siempre o que no se termine pronto, ya que siento que 
+                somos una muy hermosa pareja, con sus defectos pero con muchisimas mas virtudes c:
+            </p>
+            <p>
+                Es por eso que si un día hago algo que no te gusta o simplemente hago algo mal, te 
+                pido que sepas perdonarme, porque soy un boludo, pero un boludo que te ama con todo
+                su corazón. 
+            </p>
+        </div>
+    </section>
+
+
+    <!-- CONTADOR -->
+    <section id="contador">
+        <h2>HACE CUANTO SALIMOS?</h2>
+
+        <p id="fecha-inicio"></p>
+
+        <div id="tiempo-juntos">
+            <div class="tiempo-caja">
+                <span id="dias">0</span>
+                <p>DÍAS</p>
+            </div>
+
+            <div class="tiempo-caja">
+                <span id="horas">0</span>
+                <p>HORAS</p>
+            </div>
+
+            <div class="tiempo-caja">
+                <span id="minutos">0</span>
+                <p>MINUTOS</p>
+            </div>
+        </div>
+
+        <p class="mensaje-contador">
+           Ese es el tiempo que mi vida lleva siendo mejor :3
+        </p>
+    </section>
+
+
+
+        <!-- SECCIÓN DE CANCIONES -->
+        <section id="canciones">
+
+            <h2> Un poco de música...</h2>
+
+            <!-- CANCIÓN BLOQUEADA -->
+            <div id="cancion-bloqueada">
+
+                <img src="fotos/gettyimages-1469393237-640x640.jpg"
+                    alt="Portada de la canción"
+                    class="portada-cancion">
+
+                <h3>CANCIÓN BLOQUEADA</h3>
+
+                <p>La vas a poder escuchar luego de nuestro reencuentro c:</p>
+
+            </div>
+
+
+            <!-- CANCIÓN DISPONIBLE -->
+            <div id="cancion-disponible">
+
+                <img src="fotos/43960596_500_500.jpg"
+                    alt="Portada de la canción"
+                    class="portada-cancion">
+
+                <h3> MI ZAMBA PARA BAILAR</h3>
+
+                <p> Podes ir escuchando esta canción mientras tanto :> </p>
+
+                <audio controls>
+                    <source src="Orellana Lucca, Zamba para bailar (LETRA).mp3" type="audio/mpeg">
+                </audio>
+
+            </div>
+
+        </section>
+
+    
+
+    <!-- DESPEDIDA -->
+    <footer>
+        <p> Bueno, hasta aca llega la pagina, espero que te haya gustado mi amor. Que eso es lo que busco c:</p>
+        <p>TE AMOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO</p>
+        <span>❤️</span>
+    </footer>
+    <script>
+
+        // ========================================
+        // 2. ANIMACIÓN DE CORAZONES
+        // ========================================
+
+        function crearCorazon() {
+
+            const corazon = document.createElement("div");
+
+            corazon.classList.add("corazon-flotante");
+            corazon.innerHTML = "♥";
+
+            corazon.style.left = Math.random() * 100 + "vw";
+            corazon.style.fontSize = (15 + Math.random() * 20) + "px";
+
+            const duracion = 8 + Math.random() * 7;
+
+            corazon.style.animationDuration = duracion + "s";
+
+            document.body.appendChild(corazon);
+
+            setTimeout(() => {
+                corazon.remove();
+            }, duracion * 1000);
+        }
+
+        setInterval(crearCorazon, 900);
+
+
+
+    // ========================================
+    // 1. CONTADOR DE TIEMPO JUNTOS
+    // ========================================
+
+    // CAMBIÁ ESTA FECHA POR LA DE USTEDES
+    const fechaInicio = new Date("2026-06-30T15:30:00");
+
+    // Mostrar la fecha de inicio
+    document.getElementById("fecha-inicio").textContent =
+        "Desde el " + fechaInicio.toLocaleDateString("es-AR", {
+            day: "numeric",
+            month: "long",
+            year: "numeric"
+        });
+
+    function actualizarContador() {
+        const ahora = new Date();
+        const diferencia = ahora - fechaInicio;
+
+        if (diferencia < 0) return;
+
+        const totalMinutos = Math.floor(diferencia / 60000);
+
+        const dias = Math.floor(totalMinutos / 1440);
+        const horas = Math.floor((totalMinutos % 1440) / 60);
+        const minutos = totalMinutos % 60;
+
+        document.getElementById("dias").textContent = dias;
+        document.getElementById("horas").textContent = horas;
+        document.getElementById("minutos").textContent = minutos;
+    }
+
+    // Actualizar al entrar y cada segundo
+    actualizarContador();
+    setInterval(actualizarContador, 1000);
+
+    </script>
+
+</body>
+</html>
